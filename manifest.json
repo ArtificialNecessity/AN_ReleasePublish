@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-10-29T22:21:16.6249674+00:00",
+  "generated_at": "2026-12-05T23:50:05.986052+00:00",
   "runtime": {
     "dotnet_major": 10,
     "min_version": "10.0.0",
@@ -627,8 +627,8 @@
       "signed": false,
       "listed": true,
       "channels": {
-        "Daily": "20261029-221758",
-        "Canary": "20261029-221758",
+        "Daily": "20261205-234925",
+        "Canary": "20261205-234925",
         "Live": "20261029-221758"
       },
       "channel_history": {
@@ -636,13 +636,15 @@
           "20260915-022718",
           "20260925-005529",
           "20261029-200150",
-          "20261029-221758"
+          "20261029-221758",
+          "20261205-234925"
         ],
         "Canary": [
           "20260915-022718",
           "20260925-005529",
           "20261029-200150",
-          "20261029-221758"
+          "20261029-221758",
+          "20261205-234925"
         ],
         "Live": [
           "20260925-005529",
@@ -715,6 +717,23 @@
               "zip_size": 15963577,
               "filetable_url": "https://github.com/ArtificialNecessity/AN_ReleasePublish/releases/download/maestro-20261029-221758/Maestro-20261029-221758-win-x64.filetable.json",
               "filetable_sha256": "d20af4998260a2df70f71a73364eada982a70c9828c1c0358cc5b409ecaa7c63",
+              "cas_complete": true
+            }
+          }
+        },
+        "20261205-234925": {
+          "published_at": "2026-12-05T23:50:05.9775471+00:00",
+          "release_notes": "",
+          "notes_url": "https://github.com/ArtificialNecessity/AN_ReleasePublish/releases/tag/maestro-20261205-234925",
+          "pin": false,
+          "assets": {
+            "win-x64": {
+              "entry_executable": "ArtificialNecessity.MiricaDesktopCoordinator.exe",
+              "zip_url": "https://github.com/ArtificialNecessity/AN_ReleasePublish/releases/download/maestro-20261205-234925/Maestro-20261205-234925-win-x64.zip",
+              "zip_sha256": "f82133e78b45b5a4b9bb0186a411a939e76509bb469b4bd0a14caf3889ff5f50",
+              "zip_size": 16003756,
+              "filetable_url": "https://github.com/ArtificialNecessity/AN_ReleasePublish/releases/download/maestro-20261205-234925/Maestro-20261205-234925-win-x64.filetable.json",
+              "filetable_sha256": "3df40f9ee67c218ef60c46863394036f2b86bf51c8d7aae3583f894412f2e5a1",
               "cas_complete": true
             }
           }
